@@ -1,0 +1,60 @@
+{
+  "grupos": [
+    {
+      "id": "schwa",
+      "nome": "😴 Schwa (Som /ə/)",
+      "subgrupos": [
+        {
+          "id": "schwa_a",
+          "nome": "Schwa no A",
+          "palavras": [
+            {"ingles": "about", "fonetica": "/əˈbaʊt/", "portugues_fonetico": "(a-báut)", "traducao": "sobre"},
+            {"ingles": "banana", "fonetica": "/bəˈnænə/", "portugues_fonetico": "(ba-né-na)", "traducao": "banana"},
+            {"ingles": "alone", "fonetica": "/əˈloʊn/", "portugues_fonetico": "(a-lôun)", "traducao": "sozinho"},
+            {"ingles": "sofa", "fonetica": "/ˈsoʊfə/", "portugues_fonetico": "(só-fa)", "traducao": "sofá"},
+            {"ingles": "panda", "fonetica": "/ˈpændə/", "portugues_fonetico": "(pén-da)", "traducao": "panda"}
+          ]
+        },
+        {
+          "id": "schwa_e",
+          "nome": "Schwa no E",
+          "palavras": [
+            {"ingles": "open", "fonetica": "/ˈoʊpən/", "portugues_fonetico": "(ôu-pân)", "traducao": "abrir"},
+            {"ingles": "problem", "fonetica": "/ˈprɒbləm/", "portugues_fonetico": "(pró-blâm)", "traducao": "problema"},
+            {"ingles": "system", "fonetica": "/ˈsɪstəm/", "portugues_fonetico": "(sís-tâm)", "traducao": "sistema"},
+            {"ingles": "silent", "fonetica": "/ˈsaɪlənt/", "portugues_fonetico": "(sái-lânt)", "traducao": "silencioso"},
+            {"ingles": "taken", "fonetica": "/ˈteɪkən/", "portugues_fonetico": "(têi-kân)", "traducao": "tomado"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vogais_longas_puras",
+      "nome": "✨ Vogais Longas (Puras)",
+      "subgrupos": [
+        {
+          "id": "long_ee",
+          "nome": "EE longo",
+          "palavras": [
+            {"ingles": "see", "fonetica": "/siː/", "portugues_fonetico": "(sí)", "traducao": "ver"},
+            {"ingles": "tree", "fonetica": "/triː/", "portugues_fonetico": "(trí)", "traducao": "árvore"},
+            {"ingles": "green", "fonetica": "/ɡriːn/", "portugues_fonetico": "(grín)", "traducao": "verde"},
+            {"ingles": "eat", "fonetica": "/iːt/", "portugues_fonetico": "(ít)", "traducao": "comer"},
+            {"ingles": "sleep", "fonetica": "/slip/", "portugues_fonetico": "(slíp)", "traducao": "dormir"}
+          ]
+        },
+        {
+          "id": "long_uu_food",
+          "nome": "UU longo (Food)",
+          "palavras": [
+            {"ingles": "food", "fonetica": "/fuːd/", "portugues_fonetico": "(fúd)", "traducao": "comida"},
+            {"ingles": "moon", "fonetica": "/muːn/", "portugues_fonetico": "(mún)", "traducao": "lua"},
+            {"ingles": "cool", "fonetica": "/kuːl/", "portugues_fonetico": "(kúl)", "traducao": "legal"},
+            {"ingles": "school", "fonetica": "/skuːl/", "portugues_fonetico": "(skúl)", "traducao": "escola"},
+            {"ingles": "pool", "fonetica": "/puːl/", "portugues_fonetico": "(púl)", "traducao": "piscina"}
+          ]
+        }
+      ]
+    }
+  ]
+}
